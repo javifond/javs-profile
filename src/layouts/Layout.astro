@@ -1,0 +1,45 @@
+---
+import SEO from "../components/SEO.astro";
+import { getLangFromUrl } from "../i18n/utils";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  type?: "website" | "profile";
+}
+
+const {
+  title,
+  description = "Frontend Expert | Engineering Manager | Lead Frontend Engineer",
+  image,
+  type,
+} = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+---
+
+<!DOCTYPE html>
+<html lang={lang} class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <SEO 
+      title={title} 
+      description={description} 
+      image={image} 
+      type={type} 
+    />
+
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#111827] text-gray-100 selection:bg-emerald-500/30 overflow-x-hidden">
+    <slot />
+  </body>
+</html>

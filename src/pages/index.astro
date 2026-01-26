@@ -1,0 +1,62 @@
+---
+import { getEntry } from "astro:content";
+import CounterCard from "../components/CounterCard.astro";
+import ExperienceCard from "../components/ExperienceCard.astro";
+import Sidebar from "../components/Sidebar.astro";
+import { getLangFromUrl, useTranslations } from "../i18n/utils";
+import Layout from "../layouts/Layout.astro";
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const infoEntry = await getEntry("info", lang);
+const experienceEntry = await getEntry("experience", lang);
+
+if (!infoEntry || !experienceEntry) {
+  throw new Error(`Could not find content for language: ${lang}`);
+}
+
+const { name } = infoEntry.data;
+const experiences = experienceEntry.data;
+
+// Provided bio from user request
+const bio = [
+  "Frontend Expert with 15 years of experience designing and delivering complex web applications. Over the past 4 years, I've transitioned into engineering management—leading cross-functional teams, driving agile delivery, and balancing technical excellence with business outcomes.",
+  "I build high-performing teams by leading from the front: hands-on when needed, strategic when it counts.",
+];
+---
+
+<Layout title={`${name} | Frontend Expert`}>
+  <Sidebar />
+  
+  <main class="ml-72 min-h-screen p-16 max-w-6xl">
+    <!-- About Section -->
+    <section id="about" class="mb-24">
+      <h2 class="text-3xl font-bold text-white mb-12 uppercase tracking-tight">{t("nav.about")}</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <CounterCard count={t("hero.years_exp")} label={t("hero.years_exp_label")} />
+        <CounterCard count={t("hero.years_leading")} label={t("hero.years_leading_label")} />
+        <CounterCard count={t("hero.specialist")} label={t("hero.specialist_label")} />
+      </div>
+
+      <div class="space-y-6 text-gray-400 text-lg leading-relaxed max-w-4xl">
+        {bio.map((p) => <p>{p}</p>)}
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h2 class="text-3xl font-bold text-white mb-12 uppercase tracking-tight">{t("nav.experience")}</h2>
+      
+      <div class="space-y-6">
+        {experiences.map((exp, index) => (
+          <ExperienceCard 
+            {...exp} 
+            current={index === 0} 
+          />
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Sobre mí",
+    "componentId": "about"
+  },
+  {
+    "name": "Mi Experiencia",
+    "componentId": "experience"
+  }
+]
