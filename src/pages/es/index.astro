@@ -2,6 +2,7 @@
 import { getEntry } from "astro:content";
 import CounterCard from "../../components/CounterCard.astro";
 import ExperienceCard from "../../components/ExperienceCard.astro";
+import Footer from "../../components/Footer.astro";
 import Sidebar from "../../components/Sidebar.astro";
 import { getLangFromUrl, useTranslations } from "../../i18n/utils";
 import Layout from "../../layouts/Layout.astro";
@@ -58,5 +59,7 @@ const bio = [
         ))}
       </div>
     </section>
+    
+    <Footer />
   </main>
 </Layout>
