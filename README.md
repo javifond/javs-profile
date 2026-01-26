@@ -1,46 +1,53 @@
-# Astro Starter Kit: Basics
+# Javier Betancourth - Frontend Expert Portfolio
 
-```sh
-npm create astro@latest -- --template basics
-```
+Professional portfolio built with **Astro 5.0**, designed for high performance, accessibility, and modern SEO standards. This project serves as a comprehensive showcase of 15+ years of experience in frontend engineering and management.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🚀 Key Features
 
-## 🚀 Project Structure
+- **Performance First**: Zero-JS by default using Astro's Islands architecture.
+- **Multilingual Support**: Fully localized in English and Spanish (En/Es) using Astro's native i18n routing.
+- **Modern Tech Stack**: Built with TypeScript, Tailwind CSS, and Astro Content Collections.
+- **Advanced SEO**: 
+  - Dynamic canonical URLs and hreflang tags.
+  - JSON-LD Structured Data (Schema.org) for professional profile indexing.
+  - Optimized meta tags for social sharing (Open Graph & Twitter).
+- **Quality Assurance**: Integrated with **Biome** for lightning-fast linting/formatting and **Husky** for automated pre-commit checks.
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🛠️ Project Structure
 
 ```text
 /
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+├── src/
+│   ├── components/     # Reusable UI components (Islands)
+│   ├── content/        # Data-driven content (JSON collections for experiences, info, etc.)
+│   ├── i18n/           # Localization utilities and translation dictionaries
+│   ├── layouts/        # Base page templates and SEO wrapper
+│   ├── pages/          # Routing logic (includes /es sub-directory)
+│   └── styles/         # Global CSS and Tailwind configurations
+├── public/             # Static assets (images, manifest, icons)
+├── package.json        # Project metadata and pnpm workspace
+└── biome.json          # Tooling configuration for linting/formatting
 ```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
 
 ## 🧞 Commands
 
-All commands are run from the root of the project, from a terminal:
+All commands are run from the root of the project using **pnpm**:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+| Command | Action |
+| :--- | :--- |
+| `pnpm install` | Installs dependencies |
+| `pnpm dev` | Starts local dev server at `localhost:4321` |
+| `pnpm build` | Build your production site to `./dist/` |
+| `pnpm preview` | Preview your build locally, before deploying |
+| `pnpm lint` | Run Biome linting and formatting checks |
+| `pnpm format` | Automatically fix formatting issues with Biome |
 
-## 👀 Want to learn more?
+## 🛠 Development Workflow
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+This project uses **pnpm** and follows a strict quality gate:
+1. **Commit Hooks**: Pre-commit hooks run `biome check --write` on staged files using Husky and lint-staged.
+2. **Content Management**: All professional data is managed via JSON files in `src/content/`, providing a clean separation between data and presentation.
+
+---
+
+Built with ❤️ by [Javier Betancourth](https://github.com/javifond)
