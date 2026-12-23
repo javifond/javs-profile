@@ -8,8 +8,9 @@
   --color-muted: #a7b3c9;
   --color-accent: #34d399;
   --color-on-accent: #052e1f;
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display:
+    "Space Grotesk Variable", "Inter Variable", system-ui, sans-serif;
 }
 
 @layer base {

@@ -12,7 +12,6 @@ const page = defineCollection({
     intro: z.string(),
     contactCta: z.string(),
     projectsCta: z.string(),
-    cv: z.string(),
     nav: z.object({
       experience: z.string(),
       projects: z.string(),
