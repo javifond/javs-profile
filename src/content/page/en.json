@@ -1,0 +1,83 @@
+{
+  "metaTitle": "Javier Betancourth | Frontend Architect & Engineering Manager",
+  "metaDescription": "Frontend architect and engineering manager in Spain with 15 years in React, Next.js, Vue and TypeScript. Architecture, team leadership and side projects.",
+  "role": "Frontend Architect & Engineering Manager",
+  "headline": "I design frontend architecture and lead the teams that ship it.",
+  "intro": "15 years building complex web applications, the last five also leading teams. Hands-on when needed, strategic when it counts.",
+  "contactCta": "Get in touch",
+  "projectsCta": "See my projects",
+  "cv": "Download CV",
+  "nav": {
+    "experience": "Experience",
+    "projects": "Projects",
+    "stack": "Stack",
+    "label": "Main",
+    "skip": "Skip to content",
+    "language": "Language"
+  },
+  "stats": [
+    {
+      "value": "15+",
+      "label": "years in frontend"
+    },
+    {
+      "value": "5+",
+      "label": "years leading teams"
+    },
+    {
+      "value": "10+",
+      "label": "engineers managed"
+    }
+  ],
+  "pillarsTitle": "What I do",
+  "pillars": [
+    {
+      "title": "Architecture",
+      "text": "I make the frontend decisions that several teams build on: application templates, UI kits, design systems, micro-frontends, migrations and performance."
+    },
+    {
+      "title": "Leadership",
+      "text": "I've managed multiple teams of 10+ engineers. I own hiring, onboarding and career development, and use OKRs and DORA metrics to improve delivery."
+    },
+    {
+      "title": "Quality and delivery",
+      "text": "I set up CI/CD pipelines, release processes and a review culture that catches breaking changes early."
+    }
+  ],
+  "projectsTitle": "Built & shipping",
+  "experienceTitle": "Experience",
+  "earlier": "Earlier: LeoVegas (React and GraphQL migration), Ciklum / LottoLand, William Hill (Sportsbook frontend framework), FinancialForce and NGA HR, 2011–2018.",
+  "stackTitle": "Tech stack",
+  "stack": [
+    {
+      "label": "Core",
+      "items": "TypeScript, JavaScript, React, Next.js, Vue.js, Nuxt.js, Node.js, GraphQL"
+    },
+    {
+      "label": "Architecture",
+      "items": "Micro-frontends, design systems, UI kits, Web Components, performance, legacy migrations"
+    },
+    {
+      "label": "Testing",
+      "items": "Jest, Cypress, Vitest, Playwright"
+    },
+    {
+      "label": "Cloud and tooling",
+      "items": "AWS, CI/CD, Astro, Tailwind CSS, Sass, Storybook, ESLint, Biome"
+    },
+    {
+      "label": "AI-assisted development",
+      "items": "Claude Code, agent guardrails and review workflows"
+    },
+    {
+      "label": "Also worked with",
+      "items": "Preact, Redux, jQuery, Backbone"
+    }
+  ],
+  "contactTitle": "Let's talk about frontend architecture or engineering leadership.",
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist.",
+    "back": "Back to the home page"
+  }
+}

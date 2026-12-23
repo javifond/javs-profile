@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mi Registro Horario",
+    "badge": "Private beta",
+    "description": "Time tracking for Spanish small businesses. Clock in with one tap from any browser and export records for labour-law compliance.",
+    "url": "https://miregistrohorario.es",
+    "linkLabel": "Visit miregistrohorario.es"
+  },
+  {
+    "name": "Pilla el Bus",
+    "badge": "Live in Almería",
+    "description": "Find your nearest stop and catch your bus. Starting in Almería, built for Andalusia.",
+    "url": "https://pillaelbus.es",
+    "linkLabel": "Visit pillaelbus.es"
+  },
+  {
+    "name": "System Design Academy",
+    "badge": "Beta",
+    "description": "A learning platform for software engineers, starting with system design, with quizzes, flashcards and mock interviews.",
+    "url": "https://system-design-academy-gamma.vercel.app",
+    "linkLabel": "Try System Design Academy"
+  },
+  {
+    "name": "Agent Harness Kit",
+    "badge": "Open source",
+    "description": "Guardrails for building software with AI coding agents: consent gates, proven invariants and blind review.",
+    "url": "https://github.com/javifond/agent-harness-kit",
+    "linkLabel": "View Agent Harness Kit on GitHub"
+  }
+]

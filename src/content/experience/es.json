@@ -1,107 +1,44 @@
 [
   {
+    "title": "Team Lead y Desarrollador Frontend Senior",
+    "dates": "Mar 2026 – Actualidad",
+    "company": "Rhino Entertainment Group",
+    "description": "Lidero a 4 desarrolladores frontend y 2 QA en la migración de un stack heredado a Next.js. Responsable del proceso de releases, las mejoras de CI/CD, el rendimiento y la calidad del código.",
+    "stack": ["Next.js", "React", "TypeScript", "CI/CD"]
+  },
+  {
     "title": "Arquitecto Frontend",
-    "dates": "Marzo 2024 - Enero 2026",
+    "dates": "Mar 2024 – Ene 2026",
     "company": "Gaming Innovation Group",
-    "description": "Como Arquitecto Frontend, lidero diversos equipos de desarrollo en la alineación de iniciativas con los objetivos organizacionales, creando diseños colaborativos para la estimación e implementación. Superviso la fidelidad del diseño, el cumplimiento de la calidad y el crecimiento del equipo, al tiempo que promuevo la colaboración evolutiva y los enfoques incrementales sobre la perfección subjetiva. La participación activa con las partes interesadas y la utilización de la programación en parejas, las ceremonias de scrum y las PR facilitan el trabajo en equipo eficaz. Haciendo hincapié en la habilitación de la calidad, automatizo las canalizaciones y ofrezco modelos de alto nivel de requisitos complejos con código funcional. Abogo por una orientación ágil, proporcionando retroalimentación para mejorar los procedimientos y defender las prácticas ágiles dentro del equipo. Lidero la creación y el mantenimiento de conjuntos de herramientas frontend, incluidos los kits de UI y las plantillas de aplicaciones, y contribuyo a programas de asociación de código abierto. En resumen, mi función garantiza una colaboración eficiente, una entrega de calidad y una mejora continua, impulsando el éxito y el crecimiento de nuestros proyectos y unidad de negocio.",
-    "stack": ["ReactJS", "TypeScript", "GraphQL"]
+    "description": "Dirigí la arquitectura frontend de varios equipos: kits de UI, plantillas de aplicación y pipelines de calidad automatizados.",
+    "stack": ["React", "TypeScript", "GraphQL"]
   },
   {
-    "title": "Ingeniero Principal Frontend",
-    "dates": "Noviembre 2022 - Julio 2023",
+    "title": "Lead Frontend Engineer",
+    "dates": "Nov 2022 – Jul 2023",
     "company": "Clarivate",
-    "description": "Como Ingeniero Principal Frontend en Clarivate, encabezo el desarrollo de interfaces de usuario de vanguardia, priorizando la viabilidad técnica y el rendimiento óptimo. Aseguro la traducción fluida de los diseños UI/UX en aplicaciones altamente eficientes y escalables. Además de mi experiencia técnica, asumo un rol de liderazgo, supervisando a los miembros del equipo y a las partes interesadas, fomentando la colaboración y adhiriéndome a las pautas de arquitectura establecidas. Priorizo los estándares de calidad del software y entrego proyectos de alta calidad dentro de los plazos designados. Trabajando de forma remota desde Europa, considero gratificante contribuir a proyectos impactantes e impulsar la ingeniería frontend a escala global con Clarivate.",
-    "stack": [
-      "Javascript",
-      "ReactJS",
-      "SCSS",
-      "TypeScript",
-      "Gestión de Proyectos"
-    ]
+    "description": "Responsable técnico del departamento de Propiedad Intelectual. Desarrollé interfaces a escala empresarial, mentoricé al equipo y velé por los estándares de arquitectura.",
+    "stack": ["React", "TypeScript", "SCSS"]
   },
   {
-    "title": "Gerente de Ingeniería de Software",
-    "dates": "Noviembre 2021 - Octubre 2022",
+    "title": "Software Engineering Manager",
+    "dates": "Nov 2021 – Oct 2022",
     "company": "Gaming Innovation Group",
-    "description": "Como Gerente de Ingeniería de Software en Gaming Innovation Group, lideré con éxito múltiples equipos de desarrollo, brindando orientación, tutoría y mejoras de procesos para asegurar la creación y el mantenimiento de productos de software de alta calidad. Construyendo relaciones sólidas con las partes interesadas y el departamento de Producto, prioricé los requisitos comerciales durante todo el proceso de desarrollo. Creé un ambiente de trabajo creativo y respetuoso, protegiendo al equipo de interrupciones y desempeñando un papel clave en la contratación e integración. Colaborando con el Jefe de Desarrollo de Software, establecí y alcancé objetivos individuales y de equipo, alineándolos con los objetivos generales de la empresa.",
-    "stack": ["Gestión de Personas", "Gestión de Proyectos", "Scrum Master"]
+    "description": "Gestioné varios equipos (más de 10 ingenieros). Implanté OKR, KPI y métricas DORA, y me encargué de la contratación y el desarrollo profesional.",
+    "stack": ["Gestión de personas", "OKR", "DORA"]
   },
   {
     "title": "Líder Técnico de Equipo",
-    "dates": "Diciembre 2020 - Noviembre 2021",
+    "dates": "Dic 2020 – Nov 2021",
     "company": "Gaming Innovation Group",
-    "description": "Como Líder Técnico de Equipo con enfoque práctico, guié con éxito a un talentoso equipo de desarrollo en un entorno de trabajo remoto totalmente distribuido, asegurando la entrega de soluciones de software de alta calidad. Brindé valiosa orientación técnica y tutoría, fomentando la creatividad y la comunicación efectiva. Participé activamente en el reclutamiento e integración, colaboré con la gestión de proyectos e identifiqué oportunidades para mejorar los procesos y aumentar la eficiencia. Me mantuve actualizado con las tendencias de la industria para apoyar el crecimiento continuo del equipo.",
-    "stack": [
-      "Javascript",
-      "VueJS",
-      "SCSS",
-      "TypeScript",
-      "Web Components",
-      "Gestión de Proyectos",
-      "Gestión de Personas"
-    ]
+    "description": "Lideré un equipo totalmente remoto desarrollando productos con Vue.js y TypeScript.",
+    "stack": ["Vue.js", "TypeScript", "Web Components"]
   },
   {
-    "title": "Desarrollador Senior Frontend",
-    "dates": "Febrero 2018 - Diciembre 2020",
+    "title": "Desarrollador Frontend Senior",
+    "dates": "Feb 2018 – Dic 2020",
     "company": "Gaming Innovation Group",
-    "description": "Como Desarrollador Senior Frontend, desempeñé un papel fundamental en un proyecto pionero para la industria del juego, colaborando con la reconocida marca Hard Rock para lanzar un casino en línea para el mercado de EE. UU. Di forma a la arquitectura de la interfaz de usuario y trabajé estrechamente con el equipo de UX y las partes interesadas para desarrollar una aplicación de casino de premier nivel enfocada en un rendimiento óptimo y una experiencia de usuario atractiva. El proyecto utilizó tecnologías como PreactJS, Redux, Recompose, High Order Components, CSS Modules y el marco Stylus para el desarrollo de CSS.",
-    "stack": [
-      "HTML5",
-      "Javascript",
-      "PreactJS",
-      "Redux",
-      "Stylus",
-      "Web Components"
-    ]
-  },
-  {
-    "title": "Ingeniero Javascript",
-    "dates": "Agosto 2017 - Enero 2018",
-    "company": "LeoVegas Group",
-    "description": "En LeoVegas Group, una destacada empresa de juegos de azar en Suecia, desempeñé un papel crucial en la migración de la solución existente a una plataforma actualizada utilizando tecnologías de vanguardia. Colaborando estrechamente con el equipo de UX, me enfoqué en mejorar la experiencia del usuario y la usabilidad de los juegos de casino y casino en vivo. Como experto en UI, aseguré una interfaz fluida y atractiva. El proyecto involucró la utilización de arquitectura ReactJS/Redux, CSS Modules y GraphQL como las principales tecnologías de desarrollo.",
-    "stack": [
-      "HTML5",
-      "Javascript",
-      "ReactJS",
-      "Redux",
-      "GraphQL",
-      "CSS Modules"
-    ]
-  },
-  {
-    "title": "Desarrollador Senior Frontend",
-    "dates": "Junio 2016 - Agosto 2017",
-    "company": "Ciklum",
-    "description": "En Ciklum, desempeñé un papel clave en el desarrollo de un sitio web totalmente responsive para una empresa líder en el mercado de loterías. Colaborando estrechamente con diseñadores de UX y visuales, implementé plantillas adaptables para asegurar una visualización óptima en varios dispositivos. Utilicé técnicas de HTML, CSS y JavaScript (ECMAScript 6), junto con tecnologías como ReactJS, Arquitectura Reflux y SASS con metodología BEM. Como desarrollador principal para el proyecto del juego gratuito LottoLand Lotto, encabecé su implementación y también fui mentor de miembros junior del equipo, apoyando su crecimiento profesional. Durante mi permanencia, exploré constantemente nuevas tecnologías y oportunidades para mejorar nuestro desarrollo front-end.",
-    "stack": ["HTML5", "Javascript", "ReactJS", "Reflux", "SASS", "BEM"]
-  },
-  {
-    "title": "Desarrollador Frontend",
-    "dates": "Agosto 2015 - Junio 2016",
-    "company": "William Hill",
-    "description": "Como miembro del equipo de UX en William Hill, diseñé y desarrollé un nuevo marco de trabajo front-end para la aplicación William Hill Sportsbook, con el objetivo de crear una experiencia cohesiva y de marca en el sitio de apuestas. Utilicé HTML5, CSS3 y JavaScript, junto con marcos como jQuery, Bootstrap y Foundation. El proceso de desarrollo involucró SASS como preprocesador de CSS, Gulp como gestor de tareas y AngularJS para la aplicación de una sola página. Se emplearon metodologías ágiles para una entrega de proyectos eficiente, enfocándose en crear una interfaz de usuario visualmente atractiva y fluida en línea con la marca William Hill.",
-    "stack": ["HTML5", "AngularJS", "Javascript", "CSS3", "SASS", "BEM"]
-  },
-  {
-    "title": "Desarrollador Frontend",
-    "dates": "Mayo 2014 - Agosto 2015",
-    "company": "Financial Force",
-    "description": "Durante mi tiempo en FinancialForce.com, serví como Desarrollador Frontend, trabajando en contenido web dinámico para aplicaciones basadas en la nube en las plataformas Salesforce1 y Force.com. Utilizando mi experiencia en HTML5, CSS3 y JavaScript, creé interfaces de usuario cautivadoras. Empleé marcos frontend como jQuery y Sencha para la eficiencia y Siesta para Unit Testing para asegurar la calidad del software. Adoptando un enfoque de Desarrollo Orientado a Pruebas (TDD) y utilizando la metodología ágil SCRUM, logramos una entrega de proyectos eficiente y la satisfacción del cliente. Trabajar en FinancialForce.com me proporcionó una experiencia enriquecedora, contribuyendo a aplicaciones web de vanguardia en un entorno dinámico y colaborativo.",
-    "stack": ["HTML5", "Javascript", "CSS3", "SASS", "BEM", "TDD"]
-  },
-  {
-    "title": "Desarrollador Frontend",
-    "dates": "Febrero 2011 - Mayo 2014",
-    "company": "NGA Human Resources",
-    "description": "Como Desarrollador Frontend en NGA Human Resources, tuve un papel fundamental en el diseño, desarrollo y mantenimiento de librerías principales para una solución de recursos humanos basada en la web. Estas librerías proporcionaron modularidad y funcionalidad extendida a las características clave de la solución. Utilicé tecnologías web modernas como HTML5 y CSS3, junto con los marcos jQuery, Backbone y Bootstrap. Siguiendo las mejores prácticas de codificación, aseguré la entrega de código de alta calidad. Además, trabajé con lenguajes de marcado XML y JSON, utilizando APIs para una comunicación fluida con el Backend SAP. Fue una experiencia gratificante contribuir a una solución basada en la web robusta y eficiente para recursos humanos en NGA Human Resources.",
-    "stack": ["HTML5", "JQuery", "CSS3", "Bootstrap"]
-  },
-  {
-    "title": "Pasantía - Asistente WiMAX y WiFi",
-    "dates": "Mayo 2010 - Noviembre 2010",
-    "company": "NGA Human Resources",
-    "description": "Durante mi pasantía en AT4 wireless, contribuí como Asistente de WiMAX y WiFi, realizando diversos procedimientos de prueba para certificar tecnologías inalámbricas para dispositivos prototipo. También diseñé y desarrollé una herramienta de gestión de proyectos basada en la web para proyectos WiMAX y WiFi, incorporando características como asignación de recursos, seguimiento del progreso, gestión de presupuestos y análisis de carga de trabajo, utilizando HTML, CSS, PHP y MySQL. Esta pasantía proporcionó experiencia práctica en TI, permitiéndome aplicar mis habilidades de desarrollo web y gestión de proyectos mientras expandía mi conocimiento de las tecnologías inalámbricas. Trabajar con AT4 wireless fue una experiencia enriquecedora que mejoró mi comprensión práctica de la implementación de tecnología inalámbrica.",
-    "stack": ["HTML5", "PHP", "CSS3", "MySQL"]
+    "description": "Diseñé la arquitectura de interfaz para el lanzamiento del casino online de Hard Rock en EE. UU.",
+    "stack": ["Preact", "Redux", "CSS Modules", "Web Components"]
   }
 ]

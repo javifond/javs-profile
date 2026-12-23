@@ -1,6 +1,6 @@
 {
-  "short_name": "Javs",
-  "name": "Javier Betancourth - Frontend Expert",
+  "short_name": "Javier B.",
+  "name": "Javier Betancourth - Frontend Architect & Engineering Manager",
   "icons": [
     {
       "src": "favicon.ico",
@@ -18,8 +18,9 @@
       "sizes": "512x512"
     }
   ],
-  "start_url": ".",
-  "display": "standalone",
-  "theme_color": "#0f172a",
-  "background_color": "#ffffff"
+  "start_url": "/",
+  "display": "browser",
+  "theme_color": "#0f1420",
+  "background_color": "#0f1420",
+  "description": "Frontend architect and engineering manager: experience, tech stack and side projects."
 }
