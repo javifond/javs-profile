@@ -1,35 +1,59 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary-bg: #111827;
-  --color-secondary-bg: #1f2937;
-  --color-accent: #10b981;
-  --color-text-main: #f3f4f6;
-  --color-text-muted: #9ca3af;
+  --color-page: #0f1420;
+  --color-card: #171e2e;
+  --color-line: #2a354d;
+  --color-ink: #eef2f8;
+  --color-muted: #a7b3c9;
+  --color-accent: #34d399;
+  --color-on-accent: #052e1f;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display:
+    "Space Grotesk Variable", "Inter Variable", system-ui, sans-serif;
 }
 
 @layer base {
   html {
-    font-family: "Inter", system-ui, sans-serif;
     scroll-behavior: smooth;
   }
 
-  body {
-    background-color: var(--color-primary-bg);
-    color: var(--color-text-main);
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 
-  ::-webkit-scrollbar {
-    width: 8px;
+  body {
+    background-color: var(--color-page);
+    color: var(--color-ink);
   }
-  ::-webkit-scrollbar-track {
-    background: var(--color-primary-bg);
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
   }
-  ::-webkit-scrollbar-thumb {
-    background: var(--color-secondary-bg);
-    border-radius: 4px;
+
+  section[id] {
+    scroll-margin-top: 1.5rem;
   }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #374151;
-  }
+}
+
+@utility card {
+  border: 1px solid var(--color-line);
+  border-radius: 1.25rem;
+  background: var(--color-card);
+  padding: 1.75rem;
+  min-width: 0;
+}
+
+@utility btn {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  border: 1px solid var(--color-line);
+  border-radius: 0.75rem;
+  padding-inline: 1.25rem;
+  font-weight: 600;
 }

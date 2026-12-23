@@ -15,9 +15,15 @@ export default defineConfig({
     },
   },
 
+  build: { inlineStylesheets: "always" },
+
   vite: {
     plugins: [tailwindcss()],
   },
 
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      i18n: { defaultLocale: "en", locales: { en: "en", es: "es" } },
+    }),
+  ],
 });

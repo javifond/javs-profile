@@ -1,45 +1,35 @@
 ---
 import SEO from "../components/SEO.astro";
 import { getLangFromUrl } from "../i18n/utils";
+import "@fontsource-variable/inter";
+import "@fontsource-variable/space-grotesk";
 import "../styles/global.css";
 
 interface Props {
   title: string;
-  description?: string;
-  image?: string;
-  type?: "website" | "profile";
+  description: string;
+  noindex?: boolean;
+  structuredData?: object;
 }
 
-const {
-  title,
-  description = "Frontend Expert | Engineering Manager | Lead Frontend Engineer",
-  image,
-  type,
-} = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 ---
 
-<!DOCTYPE html>
-<html lang={lang} class="scroll-smooth">
+<!doctype html>
+<html lang={lang}>
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f1420" />
     <meta name="generator" content={Astro.generator} />
-    
-    <SEO 
-      title={title} 
-      description={description} 
-      image={image} 
-      type={type} 
-    />
-
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <SEO {...Astro.props} />
   </head>
-  <body class="bg-[#111827] text-gray-100 selection:bg-emerald-500/30 overflow-x-hidden">
+  <body class="bg-page font-sans text-ink antialiased selection:bg-accent/30">
     <slot />
   </body>
 </html>

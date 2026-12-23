@@ -1,0 +1,82 @@
+{
+  "metaTitle": "Javier Betancourth | Arquitecto Frontend y Engineering Manager",
+  "metaDescription": "Arquitecto frontend y engineering manager en España con 15 años en React, Next.js, Vue y TypeScript. Arquitectura, liderazgo de equipos y proyectos propios.",
+  "role": "Arquitecto Frontend y Engineering Manager",
+  "headline": "Diseño arquitecturas frontend y lidero a los equipos que las hacen realidad.",
+  "intro": "15 años creando aplicaciones web complejas, los últimos cinco también liderando equipos. Práctico cuando hace falta, estratégico cuando cuenta.",
+  "contactCta": "Contactar",
+  "projectsCta": "Ver mis proyectos",
+  "nav": {
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "stack": "Stack",
+    "label": "Principal",
+    "skip": "Saltar al contenido",
+    "language": "Idioma"
+  },
+  "stats": [
+    {
+      "value": "15+",
+      "label": "años en frontend"
+    },
+    {
+      "value": "5+",
+      "label": "años liderando equipos"
+    },
+    {
+      "value": "10+",
+      "label": "ingenieros gestionados"
+    }
+  ],
+  "pillarsTitle": "Qué hago",
+  "pillars": [
+    {
+      "title": "Arquitectura",
+      "text": "Tomo las decisiones frontend sobre las que construyen varios equipos: plantillas de aplicación, kits de UI, sistemas de diseño, micro-frontends, migraciones y rendimiento."
+    },
+    {
+      "title": "Liderazgo",
+      "text": "He gestionado varios equipos de más de 10 ingenieros. Me encargo de la contratación, la incorporación y el desarrollo profesional, y uso OKR y métricas DORA para mejorar la entrega."
+    },
+    {
+      "title": "Calidad y entrega",
+      "text": "Monto pipelines de CI/CD, procesos de release y una cultura de revisión que detecta a tiempo los cambios que rompen."
+    }
+  ],
+  "projectsTitle": "Proyectos propios",
+  "experienceTitle": "Experiencia",
+  "earlier": "Antes: LeoVegas (migración a React y GraphQL), Ciklum / LottoLand, William Hill (framework frontend de apuestas deportivas), FinancialForce y NGA HR, 2011–2018.",
+  "stackTitle": "Tecnologías",
+  "stack": [
+    {
+      "label": "Principales",
+      "items": "TypeScript, JavaScript, React, Next.js, Vue.js, Nuxt.js, Node.js, GraphQL"
+    },
+    {
+      "label": "Arquitectura",
+      "items": "Micro-frontends, sistemas de diseño, kits de UI, Web Components, rendimiento, migración de sistemas heredados"
+    },
+    {
+      "label": "Testing",
+      "items": "Jest, Cypress, Vitest, Playwright"
+    },
+    {
+      "label": "Cloud y herramientas",
+      "items": "AWS, CI/CD, Astro, Tailwind CSS, Sass, Storybook, ESLint, Biome"
+    },
+    {
+      "label": "Desarrollo asistido por IA",
+      "items": "Claude Code, barreras para agentes y flujos de revisión"
+    },
+    {
+      "label": "También he trabajado con",
+      "items": "Preact, Redux, jQuery, Backbone"
+    }
+  ],
+  "contactTitle": "Hablemos de arquitectura frontend o de liderazgo de ingeniería.",
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Esta página no existe.",
+    "back": "Volver al inicio"
+  }
+}

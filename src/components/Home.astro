@@ -1,0 +1,141 @@
+---
+import { getEntry } from "astro:content";
+import { getLangFromUrl } from "../i18n/utils";
+import Layout from "../layouts/Layout.astro";
+import LanguagePicker from "./LanguagePicker.astro";
+import { personGraph } from "./structuredData";
+
+const lang = getLangFromUrl(Astro.url);
+const [page, projects, experience, socials] = await Promise.all([
+  getEntry("page", lang),
+  getEntry("projects", lang),
+  getEntry("experience", lang),
+  getEntry("socials", lang),
+]);
+
+if (!page || !projects || !experience || !socials) {
+  throw new Error(`Could not find content for language: ${lang}`);
+}
+
+const t = page.data;
+const link = (name: string) => {
+  const found = socials.data.find((social) => social.name === name);
+  if (!found) throw new Error(`Missing social link: ${name}`);
+  return found.link;
+};
+
+const structuredData = personGraph({
+  site: Astro.site ?? new URL(Astro.url.origin),
+  lang,
+  title: t.metaTitle,
+  description: t.metaDescription,
+  jobTitle: t.role,
+  sameAs: [link("linkedin"), link("github")],
+  projects: projects.data,
+});
+
+const year = new Date().getFullYear();
+---
+
+<Layout title={t.metaTitle} description={t.metaDescription} structuredData={structuredData}>
+  <a href="#content" class="btn sr-only bg-card focus:not-sr-only focus:absolute focus:top-3 focus:left-3">{t.nav.skip}</a>
+  <div class="mx-auto max-w-6xl px-5 pb-12 sm:px-8">
+    <header class="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 py-5">
+      <span class="font-display text-xl font-bold">Javier Betancourth</span>
+      <nav aria-label={t.nav.label} class="flex flex-wrap items-center gap-x-6 gap-y-2 text-muted">
+        <a href="#projects" class="inline-flex min-h-11 items-center hover:text-ink">{t.nav.projects}</a>
+        <a href="#experience" class="inline-flex min-h-11 items-center hover:text-ink">{t.nav.experience}</a>
+        <a href="#stack" class="inline-flex min-h-11 items-center hover:text-ink">{t.nav.stack}</a>
+        <LanguagePicker label={t.nav.language} />
+      </nav>
+    </header>
+
+    <main id="content" class="grid grid-cols-1 gap-4 md:grid-cols-4">
+      <section class="card flex flex-col justify-center gap-4 md:col-span-3 lg:p-11">
+        <p class="font-semibold text-accent">{t.role}</p>
+        <h1 class="text-3xl leading-tight font-bold text-balance sm:text-4xl lg:text-5xl">
+          <span class="sr-only">Javier Betancourth: </span>{t.headline}
+        </h1>
+        <p class="max-w-2xl text-muted">{t.intro}</p>
+        <div class="mt-2 flex flex-wrap gap-3">
+          <a href={link("linkedin")} target="_blank" rel="noopener me" class="btn border-accent bg-accent text-on-accent">{t.contactCta}</a>
+          <a href="#projects" class="btn hover:border-accent">{t.projectsCta}</a>
+        </div>
+      </section>
+
+      <ul class="card flex flex-row flex-wrap justify-between gap-4 md:flex-col">
+        {t.stats.map((stat) => (
+          <li>
+            <span class="block font-display text-4xl font-bold text-accent">{stat.value}</span>
+            <span class="text-muted">{stat.label}</span>
+          </li>
+        ))}
+      </ul>
+
+      <section aria-labelledby="pillars-title" class="grid gap-4 md:col-span-4 md:grid-cols-3">
+        <h2 id="pillars-title" class="sr-only">{t.pillarsTitle}</h2>
+        {t.pillars.map((pillar) => (
+          <article class="card">
+            <h3 class="mb-3 text-xl font-bold">{pillar.title}</h3>
+            <p class="text-muted">{pillar.text}</p>
+          </article>
+        ))}
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title" class="mt-8 grid gap-4 md:col-span-4 md:grid-cols-2">
+        <h2 id="projects-title" class="text-3xl font-bold md:col-span-2">{t.projectsTitle}</h2>
+        {projects.data.map((project) => {
+          return (
+            <article class="card flex flex-col gap-3">
+              <p class="text-sm font-semibold text-accent">{project.badge}</p>
+              <h3 class="text-2xl font-bold">{project.name}</h3>
+              <p class="text-muted">{project.description}</p>
+              <a href={project.url} target="_blank" rel="noopener" class="mt-auto inline-flex min-h-11 items-center font-semibold text-accent underline underline-offset-4">{project.linkLabel}</a>
+            </article>
+          );
+        })}
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title" class="card mt-8 md:col-span-3">
+        <h2 id="experience-title" class="mb-4 text-3xl font-bold">{t.experienceTitle}</h2>
+        <ol>
+          {experience.data.map((role) => (
+            <li class="border-t border-line py-5">
+              <h3 class="text-lg font-bold">{role.title} <span class="font-medium text-accent">· {role.company}</span></h3>
+              <p class="text-sm text-muted">{role.dates}</p>
+              <p class="mt-2 text-muted">{role.description}</p>
+              <ul class="mt-3 flex flex-wrap gap-2">
+                {role.stack.map((item) => (
+                  <li class="rounded-full border border-line px-3 py-1 text-sm">{item}</li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
+        <p class="border-t border-line pt-5 text-muted">{t.earlier}</p>
+      </section>
+
+      <section id="stack" aria-labelledby="stack-title" class="card mt-8">
+        <h2 id="stack-title" class="mb-4 text-3xl font-bold">{t.stackTitle}</h2>
+        <dl class="space-y-4">
+          {t.stack.map((group) => (
+            <div>
+              <dt class="font-semibold">{group.label}</dt>
+              <dd class="text-muted">{group.items}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section class="card flex flex-col gap-4 border-accent bg-accent text-on-accent md:col-span-4">
+        <h2 class="text-3xl font-bold">{t.contactTitle}</h2>
+        <div class="flex flex-wrap gap-3">
+          <a href={link("linkedin")} target="_blank" rel="noopener me" class="btn border-on-accent bg-on-accent text-ink">LinkedIn</a>
+          <a href={link("github")} target="_blank" rel="noopener me" class="btn border-on-accent">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pt-8 text-sm text-muted">© {year} Javier Betancourth.</footer>
+  </div>
+</Layout>

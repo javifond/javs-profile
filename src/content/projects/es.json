@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Mi Registro Horario",
+    "badge": "Beta privada",
+    "description": "Registro horario para pymes. Fichaje con un toque desde cualquier navegador y registros exportables para cumplir la normativa laboral.",
+    "url": "https://miregistrohorario.es",
+    "linkLabel": "Visitar miregistrohorario.es"
+  },
+  {
+    "name": "Pilla el Bus",
+    "badge": "Disponible en Almería",
+    "description": "Encuentra tu parada más cercana y pilla el bus. Empieza en Almería, pensado para Andalucía.",
+    "url": "https://pillaelbus.es",
+    "linkLabel": "Visitar pillaelbus.es"
+  },
+  {
+    "name": "System Design Academy",
+    "badge": "Beta",
+    "description": "Plataforma de aprendizaje para ingenieros de software, empezando por diseño de sistemas, con cuestionarios, tarjetas de repaso y entrevistas simuladas (en inglés).",
+    "url": "https://system-design-academy-gamma.vercel.app",
+    "linkLabel": "Probar System Design Academy"
+  },
+  {
+    "name": "Agent Harness Kit",
+    "badge": "Código abierto",
+    "description": "Barreras de seguridad para programar con agentes de IA: consentimiento explícito, invariantes demostradas y revisión a ciegas.",
+    "url": "https://github.com/javifond/agent-harness-kit",
+    "linkLabel": "Ver Agent Harness Kit en GitHub"
+  }
+]
